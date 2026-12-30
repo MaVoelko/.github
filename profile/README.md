@@ -1,4 +1,4 @@
-![MaVoelko Software: Software that gets built – and keeps running](https://raw.githubusercontent.com/MaVoelko/.github/main/profile/banner.png)
+![MaVoelko Software: Software that gets built – and keeps running](https://raw.githubusercontent.com/MaVoelko/.github/main/profile/banner.png?v=2)
 
 # MaVoelko Software
 
