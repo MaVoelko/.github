@@ -1,22 +1,22 @@
-![MaVoelko Software: Software, die gebaut wird – und läuft](https://raw.githubusercontent.com/MaVoelko/.github/main/profile/banner.png)
+![MaVoelko Software: Software that gets built – and keeps running](https://raw.githubusercontent.com/MaVoelko/.github/main/profile/banner.png)
 
 # MaVoelko Software
 
-Wir entwickeln und betreiben Software für kleine und mittelständische Unternehmen. Aus Haan in Nordrhein-Westfalen.
+We build and run software for small and medium-sized businesses. Based in Haan, North Rhine-Westphalia, Germany.
 
-**Was wir machen**
+**What we do**
 
-- Desktop-, Client-Server-, Web- und SaaS-Anwendungen
-- Apps für Mac, iPhone und iPad
-- Schnittstellen und Automatisierung, zum Beispiel rund um JTL-Wawi
-- Hosting und Betrieb in Microsoft Azure, bei Hetzner oder in Ihrer Umgebung
+- Desktop, client-server, web and SaaS applications
+- Apps for Mac, iPhone and iPad
+- Integrations and automation, for example around JTL-Wawi
+- Hosting and operations in Microsoft Azure, at Hetzner or in your own environment
 
-**Unser erstes Produkt: CBM**
+**Our first product: CBM**
 
-CBM verwaltet Verträge mit wiederkehrenden und nutzungsabhängigen Leistungen und erzeugt daraus die Abrechnung. [Mehr über CBM](https://www.mavoelko-software.de/produkte/cbm/)
+CBM manages contracts with recurring and usage-based services and turns them into billing. [More about CBM](https://www.mavoelko-software.de/en/products/cbm/)
 
-**Kontakt**
+**Contact**
 
-[Website](https://www.mavoelko-software.de) · [IT-Betreuung](https://www.mavoelko-it.de) · [info@mavoelko-software.de](mailto:info@mavoelko-software.de) · [Impressum](https://www.mavoelko-software.de/impressum/)
+[Website](https://www.mavoelko-software.de/en/) · [IT support](https://www.mavoelko-it.de/en/) · [info@mavoelko-software.de](mailto:info@mavoelko-software.de) · [Legal notice](https://www.mavoelko-software.de/en/imprint/)
 
-<sub>Unsere Projekte sind überwiegend nicht öffentlich. Wir freuen uns trotzdem über eine Nachricht.</sub>
+<sub>Most of our projects are not public. We would still be glad to hear from you.</sub>
